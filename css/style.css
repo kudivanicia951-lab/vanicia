@@ -17,4 +17,8 @@ background-color: red;
 border-radius: 10px;
 border: 4px dashed black;
 box-sizing: border-box;
+text-align: center;
+box-sizing: border-box;
+line-height: 200px;
+align-items: center;
 }
